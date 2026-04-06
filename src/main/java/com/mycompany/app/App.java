@@ -10,7 +10,7 @@ public class App {
     public App() {}
 
     public static void main(String[] args) {
-        System.out.println("lmao");
+        System.out.println("yodeli la hee hoo");
     }
 
     public String getMessage() {
